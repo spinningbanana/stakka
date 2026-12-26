@@ -3,6 +3,10 @@ a legally distinct stacker game
 
 in this game that is (not) tetris you stack blocks and stuff... have fun!!
 
+![gameplay](./demo.gif)
+
+![tspin!](./tspin.gif)
+
 # controls
 there's not a way to change controls yet, but I'll add it in the future
 
